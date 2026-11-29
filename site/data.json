@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-28T20:05:23.687940+00:00",
+  "generated_at": "2026-11-29T07:29:27.496553+00:00",
   "dashboard": {
     "current_cycle": "PG Counselling 2026",
     "rounds_seen": [
       "Round 2",
       "Round 1"
     ],
-    "last_checked": "2026-11-28T20:05:23.677792+00:00",
+    "last_checked": "2026-11-29T07:29:27.486605+00:00",
     "last_official_update": "2026-11-23",
     "sources_monitored": 3,
     "total_documents": 594
@@ -21402,17 +21402,17 @@
   "sources": [
     {
       "source_id": "mcc_pg_archive",
-      "last_finished_at": "2026-11-28T20:05:23.677792+00:00",
+      "last_finished_at": "2026-11-29T07:29:27.486605+00:00",
       "status": "ok"
     },
     {
       "source_id": "mcc_pg_current_events",
-      "last_finished_at": "2026-11-28T20:05:21.756042+00:00",
+      "last_finished_at": "2026-11-29T07:29:26.244739+00:00",
       "status": "ok"
     },
     {
       "source_id": "mcc_pg_news_events",
-      "last_finished_at": "2026-11-28T20:05:22.815989+00:00",
+      "last_finished_at": "2026-11-29T07:29:26.534221+00:00",
       "status": "ok"
     }
   ]
