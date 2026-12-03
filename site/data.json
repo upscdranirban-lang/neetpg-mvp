@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:34:07.624638+00:00",
+  "generated_at": "2026-12-03T07:24:40.237440+00:00",
   "dashboard": {
     "current_cycle": "PG Counselling 2026",
     "rounds_seen": [
@@ -7,12 +7,32 @@
       "Round 2",
       "Round 1"
     ],
-    "last_checked": "2026-12-02T02:34:07.617561+00:00",
-    "last_official_update": "2026-12-01",
+    "last_checked": "2026-12-03T07:24:40.227068+00:00",
+    "last_official_update": "2026-12-02",
     "sources_monitored": 3,
-    "total_documents": 600
+    "total_documents": 601
   },
   "documents": [
+    {
+      "id": 601,
+      "source_id": "mcc_pg_news_events",
+      "content_hash": "12a609ae73841e7a08d305af3b4ee004e55263c8c5e718fda2a23c181753487c",
+      "title": "NRI List of Eligible Candidates for PG 2026 Round-3",
+      "file_url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/20261202818186906.pdf",
+      "doc_type": "nri_notice",
+      "doc_type_confidence": 0.9,
+      "cycle_label": "PG Counselling 2026",
+      "round_label": "Round 3",
+      "pub_date": "2026-12-02",
+      "pub_date_basis": "filename",
+      "pub_date_confidence": "medium",
+      "retrieved_at": "2026-12-03T07:24:39.464158+00:00",
+      "listing_position": 0,
+      "raw_year_column": "2026",
+      "superseded_by_id": null,
+      "source_url": "https://mcc.nic.in/news-events-pg/",
+      "authority_name": "Medical Counselling Committee"
+    },
     {
       "id": 600,
       "source_id": "mcc_pg_news_events",
@@ -12016,6 +12036,22 @@
   ],
   "changes": [
     {
+      "id": 601,
+      "document_id": 601,
+      "change_type": "new_document",
+      "detected_at": "2026-12-03T07:24:39.464158+00:00",
+      "run_id": 656,
+      "summary": "New nri notice: NRI List of Eligible Candidates for PG 2026 Round-3",
+      "title": "NRI List of Eligible Candidates for PG 2026 Round-3",
+      "doc_type": "nri_notice",
+      "file_url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/20261202818186906.pdf",
+      "round_label": "Round 3",
+      "cycle_label": "PG Counselling 2026",
+      "pub_date": "2026-12-02",
+      "pub_date_basis": "filename",
+      "pub_date_confidence": "medium"
+    },
+    {
       "id": 600,
       "document_id": 600,
       "change_type": "new_document",
@@ -21619,17 +21655,17 @@
   "sources": [
     {
       "source_id": "mcc_pg_archive",
-      "last_finished_at": "2026-12-02T02:34:07.617561+00:00",
+      "last_finished_at": "2026-12-03T07:24:40.227068+00:00",
       "status": "ok"
     },
     {
       "source_id": "mcc_pg_current_events",
-      "last_finished_at": "2026-12-02T02:34:06.141034+00:00",
+      "last_finished_at": "2026-12-03T07:24:39.167515+00:00",
       "status": "ok"
     },
     {
       "source_id": "mcc_pg_news_events",
-      "last_finished_at": "2026-12-02T02:34:06.556984+00:00",
+      "last_finished_at": "2026-12-03T07:24:39.489293+00:00",
       "status": "ok"
     }
   ]
