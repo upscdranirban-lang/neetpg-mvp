@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:56:49.764669+00:00",
+  "generated_at": "2026-12-04T20:52:18.952989+00:00",
   "dashboard": {
     "current_cycle": "PG Counselling 2026",
     "rounds_seen": [
@@ -7,12 +7,32 @@
       "Round 2",
       "Round 1"
     ],
-    "last_checked": "2026-12-04T07:56:49.758571+00:00",
-    "last_official_update": "2026-12-03",
+    "last_checked": "2026-12-04T20:52:18.945770+00:00",
+    "last_official_update": "2026-12-04",
     "sources_monitored": 3,
-    "total_documents": 602
+    "total_documents": 603
   },
   "documents": [
+    {
+      "id": 603,
+      "source_id": "mcc_pg_news_events",
+      "content_hash": "9115945035a0251c4686eb59bede661f1ae4c33ff4d453319733969b52666c1c",
+      "title": "Notice for Re-Opening of Resignation of Round-1 & 2, PG-2026",
+      "file_url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/20261204391808519.pdf",
+      "doc_type": "public_notice",
+      "doc_type_confidence": 0.9,
+      "cycle_label": null,
+      "round_label": "Round 1",
+      "pub_date": "2026-12-04",
+      "pub_date_basis": "filename",
+      "pub_date_confidence": "medium",
+      "retrieved_at": "2026-12-04T20:52:17.645106+00:00",
+      "listing_position": 0,
+      "raw_year_column": "2026",
+      "superseded_by_id": null,
+      "source_url": "https://mcc.nic.in/news-events-pg/",
+      "authority_name": "Medical Counselling Committee"
+    },
     {
       "id": 602,
       "source_id": "mcc_pg_news_events",
@@ -12056,6 +12076,22 @@
   ],
   "changes": [
     {
+      "id": 603,
+      "document_id": 603,
+      "change_type": "new_document",
+      "detected_at": "2026-12-04T20:52:17.645106+00:00",
+      "run_id": 662,
+      "summary": "New public notice: Notice for Re-Opening of Resignation of Round-1 & 2, PG-2026",
+      "title": "Notice for Re-Opening of Resignation of Round-1 & 2, PG-2026",
+      "doc_type": "public_notice",
+      "file_url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/20261204391808519.pdf",
+      "round_label": "Round 1",
+      "cycle_label": null,
+      "pub_date": "2026-12-04",
+      "pub_date_basis": "filename",
+      "pub_date_confidence": "medium"
+    },
+    {
       "id": 602,
       "document_id": 602,
       "change_type": "new_document",
@@ -21691,17 +21727,17 @@
   "sources": [
     {
       "source_id": "mcc_pg_archive",
-      "last_finished_at": "2026-12-04T07:56:49.758571+00:00",
+      "last_finished_at": "2026-12-04T20:52:18.945770+00:00",
       "status": "ok"
     },
     {
       "source_id": "mcc_pg_current_events",
-      "last_finished_at": "2026-12-04T07:56:47.867072+00:00",
+      "last_finished_at": "2026-12-04T20:52:17.353510+00:00",
       "status": "ok"
     },
     {
       "source_id": "mcc_pg_news_events",
-      "last_finished_at": "2026-12-04T07:56:48.235454+00:00",
+      "last_finished_at": "2026-12-04T20:52:17.670915+00:00",
       "status": "ok"
     }
   ]
