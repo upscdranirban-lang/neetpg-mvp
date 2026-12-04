@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:24:40.237440+00:00",
+  "generated_at": "2026-12-04T07:56:49.764669+00:00",
   "dashboard": {
     "current_cycle": "PG Counselling 2026",
     "rounds_seen": [
@@ -7,12 +7,32 @@
       "Round 2",
       "Round 1"
     ],
-    "last_checked": "2026-12-03T07:24:40.227068+00:00",
-    "last_official_update": "2026-12-02",
+    "last_checked": "2026-12-04T07:56:49.758571+00:00",
+    "last_official_update": "2026-12-03",
     "sources_monitored": 3,
-    "total_documents": 601
+    "total_documents": 602
   },
   "documents": [
+    {
+      "id": 602,
+      "source_id": "mcc_pg_news_events",
+      "content_hash": "f250ecd3aaf6156221c778d2d1b85c60d524df64fbcb75d81f86689285529c5b",
+      "title": "Advisory for Fake Notice regarding Percentile Reduction",
+      "file_url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/202612031818184912.pdf",
+      "doc_type": "unclassified",
+      "doc_type_confidence": 0.3,
+      "cycle_label": null,
+      "round_label": null,
+      "pub_date": "2026-12-03",
+      "pub_date_basis": "filename",
+      "pub_date_confidence": "medium",
+      "retrieved_at": "2026-12-04T07:56:48.215462+00:00",
+      "listing_position": 0,
+      "raw_year_column": "2026",
+      "superseded_by_id": null,
+      "source_url": "https://mcc.nic.in/news-events-pg/",
+      "authority_name": "Medical Counselling Committee"
+    },
     {
       "id": 601,
       "source_id": "mcc_pg_news_events",
@@ -12036,6 +12056,22 @@
   ],
   "changes": [
     {
+      "id": 602,
+      "document_id": 602,
+      "change_type": "new_document",
+      "detected_at": "2026-12-04T07:56:48.215462+00:00",
+      "run_id": 659,
+      "summary": "New unclassified: Advisory for Fake Notice regarding Percentile Reduction",
+      "title": "Advisory for Fake Notice regarding Percentile Reduction",
+      "doc_type": "unclassified",
+      "file_url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/202612031818184912.pdf",
+      "round_label": null,
+      "cycle_label": null,
+      "pub_date": "2026-12-03",
+      "pub_date_basis": "filename",
+      "pub_date_confidence": "medium"
+    },
+    {
       "id": 601,
       "document_id": 601,
       "change_type": "new_document",
@@ -21655,17 +21691,17 @@
   "sources": [
     {
       "source_id": "mcc_pg_archive",
-      "last_finished_at": "2026-12-03T07:24:40.227068+00:00",
+      "last_finished_at": "2026-12-04T07:56:49.758571+00:00",
       "status": "ok"
     },
     {
       "source_id": "mcc_pg_current_events",
-      "last_finished_at": "2026-12-03T07:24:39.167515+00:00",
+      "last_finished_at": "2026-12-04T07:56:47.867072+00:00",
       "status": "ok"
     },
     {
       "source_id": "mcc_pg_news_events",
-      "last_finished_at": "2026-12-03T07:24:39.489293+00:00",
+      "last_finished_at": "2026-12-04T07:56:48.235454+00:00",
       "status": "ok"
     }
   ]
