@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:20:03.737410+00:00",
+  "generated_at": "2027-01-02T18:24:57.072006+00:00",
   "dashboard": {
     "current_cycle": "PG Counselling 2026",
     "rounds_seen": [
@@ -7,12 +7,52 @@
       "Round 2",
       "Round 1"
     ],
-    "last_checked": "2027-01-02T06:20:03.730875+00:00",
-    "last_official_update": "2027-01-01",
+    "last_checked": "2027-01-02T18:24:57.063953+00:00",
+    "last_official_update": "2027-01-02",
     "sources_monitored": 3,
-    "total_documents": 606
+    "total_documents": 608
   },
   "documents": [
+    {
+      "id": 608,
+      "source_id": "mcc_pg_current_events",
+      "content_hash": "19b8f11c3e7210ad482b8f719b7d42183dbc43575491012d4a814b0cb4817faf",
+      "title": "CLEAR VACANCY ROUND 3 (MD/ MS/ DNB) \u2013 PG COUNSELLING 2026 dated 02.01.2027.pdf",
+      "file_url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2027/01/202701021204302945.pdf",
+      "doc_type": "vacancy",
+      "doc_type_confidence": 0.9,
+      "cycle_label": "PG Counselling 2026",
+      "round_label": "Round 3",
+      "pub_date": "2027-01-02",
+      "pub_date_basis": "title",
+      "pub_date_confidence": "high",
+      "retrieved_at": "2027-01-02T18:24:55.185984+00:00",
+      "listing_position": 1,
+      "raw_year_column": "2027",
+      "superseded_by_id": null,
+      "source_url": "https://mcc.nic.in/current-events-pg/",
+      "authority_name": "Medical Counselling Committee"
+    },
+    {
+      "id": 607,
+      "source_id": "mcc_pg_current_events",
+      "content_hash": "6082c0f06f7add0d5a761847bb2d96a2f08321382892233031b26005a852064f",
+      "title": "VIRTUAL VACANCY ROUND 3 (MD/ MS /DNB) \u2013 PG COUNSELLING 2026 dated 02.01.2027.pdf",
+      "file_url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2027/01/20270102644493794.pdf",
+      "doc_type": "vacancy",
+      "doc_type_confidence": 0.9,
+      "cycle_label": "PG Counselling 2026",
+      "round_label": "Round 3",
+      "pub_date": "2027-01-02",
+      "pub_date_basis": "title",
+      "pub_date_confidence": "high",
+      "retrieved_at": "2027-01-02T18:24:55.185984+00:00",
+      "listing_position": 0,
+      "raw_year_column": "2027",
+      "superseded_by_id": null,
+      "source_url": "https://mcc.nic.in/current-events-pg/",
+      "authority_name": "Medical Counselling Committee"
+    },
     {
       "id": 606,
       "source_id": "mcc_pg_news_events",
@@ -12136,6 +12176,38 @@
   ],
   "changes": [
     {
+      "id": 608,
+      "document_id": 608,
+      "change_type": "new_document",
+      "detected_at": "2027-01-02T18:24:55.185984+00:00",
+      "run_id": 850,
+      "summary": "New vacancy: CLEAR VACANCY ROUND 3 (MD/ MS/ DNB) \u2013 PG COUNSELLING 2026 dated 02.01.2027.pdf",
+      "title": "CLEAR VACANCY ROUND 3 (MD/ MS/ DNB) \u2013 PG COUNSELLING 2026 dated 02.01.2027.pdf",
+      "doc_type": "vacancy",
+      "file_url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2027/01/202701021204302945.pdf",
+      "round_label": "Round 3",
+      "cycle_label": "PG Counselling 2026",
+      "pub_date": "2027-01-02",
+      "pub_date_basis": "title",
+      "pub_date_confidence": "high"
+    },
+    {
+      "id": 607,
+      "document_id": 607,
+      "change_type": "new_document",
+      "detected_at": "2027-01-02T18:24:55.185984+00:00",
+      "run_id": 850,
+      "summary": "New vacancy: VIRTUAL VACANCY ROUND 3 (MD/ MS /DNB) \u2013 PG COUNSELLING 2026 dated 02.01.2027.pdf",
+      "title": "VIRTUAL VACANCY ROUND 3 (MD/ MS /DNB) \u2013 PG COUNSELLING 2026 dated 02.01.2027.pdf",
+      "doc_type": "vacancy",
+      "file_url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2027/01/20270102644493794.pdf",
+      "round_label": "Round 3",
+      "cycle_label": "PG Counselling 2026",
+      "pub_date": "2027-01-02",
+      "pub_date_basis": "title",
+      "pub_date_confidence": "high"
+    },
+    {
       "id": 606,
       "document_id": 606,
       "change_type": "new_document",
@@ -21835,17 +21907,17 @@
   "sources": [
     {
       "source_id": "mcc_pg_archive",
-      "last_finished_at": "2027-01-02T06:20:03.730875+00:00",
+      "last_finished_at": "2027-01-02T18:24:57.063953+00:00",
       "status": "ok"
     },
     {
       "source_id": "mcc_pg_current_events",
-      "last_finished_at": "2027-01-02T06:20:02.959857+00:00",
+      "last_finished_at": "2027-01-02T18:24:55.201851+00:00",
       "status": "ok"
     },
     {
       "source_id": "mcc_pg_news_events",
-      "last_finished_at": "2027-01-02T06:20:03.239338+00:00",
+      "last_finished_at": "2027-01-02T18:24:56.250012+00:00",
       "status": "ok"
     }
   ]
